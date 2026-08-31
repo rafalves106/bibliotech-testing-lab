@@ -2,9 +2,12 @@
 
 ## 1. Identificação
 
-**Equipe:** _(preencher)_
+**Equipe:** Rafael Martins Alves, Octávio Augusto, Arthur Marzano
 
-**Integrantes:** _(preencher)_
+**Integrantes:**
+- Rafael Martins Alves — RA 325210271
+- Octávio Augusto — RA 326138211
+- Arthur Marzano — RA 32524206
 
 **Data:** 2026-08-31
 
@@ -107,7 +110,7 @@ Quando a equipe considerará a atividade de teste concluída?
 - [x] Matriz de rastreabilidade
 - [x] Evidência de cobertura
 - [x] Registro de defeitos
-- [ ] Pull Request
+- [x] Pull Request
 - [x] Parecer de QA
 
 ---

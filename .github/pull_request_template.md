@@ -2,9 +2,12 @@
 
 ## Equipe
 
-**Equipe:** _(preencher)_
+**Equipe:** Rafael Martins Alves, Octávio Augusto, Arthur Marzano
 
-**Integrantes:** _(preencher)_
+**Integrantes:**
+- Rafael Martins Alves — RA 325210271
+- Octávio Augusto — RA 326138211
+- Arthur Marzano — RA 32524206
 
 ---
 
